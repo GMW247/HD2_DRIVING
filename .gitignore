@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+app/
+.vs/
+*.user
+
+# Personal calibration and backups (each user creates their own with calibrate)
+profile.json
+*.bak.json
+
+# Diagnostic captures
+paddle-capture*.txt

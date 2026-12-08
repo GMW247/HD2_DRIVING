@@ -1,0 +1,52 @@
+{
+  "Steering": {
+    "Device": "V900GEN2",
+    "Axis": 0,
+    "Center": 32767,
+    "Left": 0,
+    "Right": 65535
+  },
+  "Throttle": {
+    "Device": "V900GEN2",
+    "Axis": 0,
+    "Rest": 0,
+    "Full": 0,
+    "Button": 14
+  },
+  "Brake": {
+    "Device": "V900GEN2",
+    "Axis": 0,
+    "Rest": 0,
+    "Full": 0,
+    "Button": 13
+  },
+  "Buttons": [
+    {
+      "Device": "V900GEN2",
+      "Button": 0,
+      "Target": "A"
+    },
+    {
+      "Device": "V900GEN2",
+      "Button": 1,
+      "Target": "B"
+    },
+    {
+      "Device": "V900GEN2",
+      "Button": 2,
+      "Target": "X"
+    },
+    {
+      "Device": "V900GEN2",
+      "Button": 3,
+      "Target": "Y"
+    }
+  ],
+  "PedalMode": "Triggers",
+  "SteeringRange": 0.4,
+  "SteeringDeadzone": 0.02,
+  "SteeringCurve": 1.7,
+  "ButtonPedalRampSeconds": 0,
+  "ButtonPedalReleaseSeconds": 0,
+  "DpadDevice": "V900GEN2"
+}
